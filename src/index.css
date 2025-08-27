@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+#hero{
+background-image: url(./assets/heroMob.jpg);
+background-size: cover;
+}
+
+
+@media (min-width: 768px) {
+    #hero{
+        background-image: url(./assets/hero.jpg);
+        background-size: cover;
+    }
+    
+}
